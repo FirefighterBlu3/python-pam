@@ -730,18 +730,18 @@ testutils = ["gitpython (>3)"]
 
 [[package]]
 name = "pyproject-api"
-version = "1.11.0"
+version = "1.14.0"
 description = "API to interact with the python pyproject.toml based projects"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["dev", "test"]
 files = [
-    {file = "pyproject_api-1.11.0-py3-none-any.whl", hash = "sha256:860060c8832dce983b5eec6f41c4c43eb3ec06ff7332387a63acdf5ca27b68d8"},
-    {file = "pyproject_api-1.11.0.tar.gz", hash = "sha256:b8807d85a293e6c9f133e6575946fed45f1d42b22d58c780b33aa2421a799549"},
+    {file = "pyproject_api-1.14.0-py3-none-any.whl", hash = "sha256:2693b0faf8606958786edf0599a6d36ffba8fb31bbf520e06e985f7c36e390b0"},
+    {file = "pyproject_api-1.14.0.tar.gz", hash = "sha256:0e7e323dcb69cb06550bc67345deb4ff4fab7f044919cf57d116bd56e5bc2102"},
 ]
 
 [package.dependencies]
-packaging = ">=25"
+packaging = ">=26.3"
 
 [[package]]
 name = "pytest"
@@ -803,14 +803,14 @@ python-dotenv = ">=1.2.4"
 
 [[package]]
 name = "python-discovery"
-version = "1.6.6"
+version = "1.9.12"
 description = "Python interpreter discovery"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev", "test"]
 files = [
-    {file = "python_discovery-1.6.6-py3-none-any.whl", hash = "sha256:95e644ce8625c62dc195a603da9f8138ca5a35048224911b2cf7b3028025527a"},
-    {file = "python_discovery-1.6.6.tar.gz", hash = "sha256:d687024fec55c489e7a465c7f5644300a4d9dbf7727a556a85660536ee922933"},
+    {file = "python_discovery-1.9.12-py3-none-any.whl", hash = "sha256:097f976582fd19a46aa223d91a36f8b1778f5739724623d7df18bd4165cecd2b"},
+    {file = "python_discovery-1.9.12.tar.gz", hash = "sha256:93619c779007782b254b76b3c1015707534eea8fc06e0a4a2ca9140c80671b4e"},
 ]
 
 [package.dependencies]
@@ -971,14 +971,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.67.2"
+version = "4.68.3"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev", "test"]
 files = [
-    {file = "tox-4.67.2-py3-none-any.whl", hash = "sha256:429c249603ef9c99fec3871ac2d9e05d00cc7c02c110c099a2fe942bcb90fb8a"},
-    {file = "tox-4.67.2.tar.gz", hash = "sha256:be272aa5b9503fc084c82da242df124835e23cb86fc337f8e33804f011fc3ca5"},
+    {file = "tox-4.68.3-py3-none-any.whl", hash = "sha256:24fa1118893967a80b54b6763f82de4c0447b80388eb80520d6f525d4f7518da"},
+    {file = "tox-4.68.3.tar.gz", hash = "sha256:b0fef7470a903aca0d09200676d05b326634ae2c00ee5f116499bfe195fc873c"},
 ]
 
 [package.dependencies]
@@ -988,8 +988,8 @@ filelock = ">=3.25"
 packaging = ">=26"
 platformdirs = ">=4.9.4"
 pluggy = ">=1.6"
-pyproject-api = ">=1.10"
-python-discovery = ">=1.4.4"
+pyproject-api = ">=1.12"
+python-discovery = ">=1.9"
 tomli-w = ">=1.2"
 typing-extensions = {version = ">=4.15", markers = "python_version < \"3.13\""}
 virtualenv = ">=21.1"
@@ -1033,4 +1033,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "31a9a7da945d58dfd4f72688e35d97384cb39879956f5cf5747cd5c701d457c7"
+content-hash = "ae91a2c5db192dfc1bc29da81fbf3b40cb17ce5459cb6df4a6e288ebdd5a4ade"
