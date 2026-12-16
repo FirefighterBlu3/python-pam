@@ -4,6 +4,7 @@
 December 15, 2026
 
   - raise tox to 4.69.1, pylint to 4.2.0, mypy to 2.4.1, flake8 to 7.5.0, and pytest-env to 1.11.1
+  - raise tox-gh-actions to 3.5.1 so CI can load tox 4.69.1
   - bump filelock to 4.6.1 (4.2.4 is vulnerable; 4.6.1 is the newest clean 4.x)
   - refresh packaging to 26.4 and hashed CI pins
 

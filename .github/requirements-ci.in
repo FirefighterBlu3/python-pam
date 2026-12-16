@@ -7,4 +7,4 @@
 #
 # You only need to edit tox-gh-actions here when you intentionally bump it.
 tox==4.69.1
-tox-gh-actions==3.5.0
+tox-gh-actions==3.5.1

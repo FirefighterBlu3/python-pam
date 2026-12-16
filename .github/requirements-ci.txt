@@ -60,9 +60,9 @@ tox==4.69.1 \
     # via
     #   -r .github/requirements-ci.in
     #   tox-gh-actions
-tox-gh-actions==3.5.0 \
-    --hash=sha256:070790114c92f4c94337047515ca5e077ceb269a5cb9366e0a0b3440a024eca1 \
-    --hash=sha256:cc8e148c4513042e5019973e5672594c3df241b035e7fb550f6f778588110051
+tox-gh-actions==3.5.1 \
+    --hash=sha256:64110badbcfa0443a4a35102dbc4b9141926f9e5114f62f97e66a234e177b7a5 \
+    --hash=sha256:c8183a4ec490d59770e10b68e6062bcf5421b7c9159f66842591da0aa21c8bf7
     # via -r .github/requirements-ci.in
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
