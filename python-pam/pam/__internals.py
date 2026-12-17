@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Florian Best <best@univention.de>
+# SPDX-FileContributor: David Ford <david@blue-labs.org>
+# SPDX-License-Identifier: MIT
 """Internal PAM implementation using ctypes.
 
 This module provides the low-level interface to Linux-PAM using ctypes,

@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2020 Florian Best <best@univention.de>
+# SPDX-FileContributor: David Ford <david@blue-labs.org>
+# SPDX-License-Identifier: MIT
+
 import os
 import sys
 from ctypes import cdll
