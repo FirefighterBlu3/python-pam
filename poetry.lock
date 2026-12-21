@@ -967,14 +967,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.69.1"
+version = "4.70.0"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev", "test"]
 files = [
-    {file = "tox-4.69.1-py3-none-any.whl", hash = "sha256:0aa9cbc5418ec19d7e72fdfb17e0c3d752097c5c15d8cf7841b96733db9fb023"},
-    {file = "tox-4.69.1.tar.gz", hash = "sha256:06915b403ff4823a4e882f4e6d90cf1234215ad9d4a64439ee116a34785dfe8d"},
+    {file = "tox-4.70.0-py3-none-any.whl", hash = "sha256:67daf2d03ff95a457b5226445418b8f42965f67787a825bb5d61a88de65e92d9"},
+    {file = "tox-4.70.0.tar.gz", hash = "sha256:d08a8a5d0f21687d9c31ebf94ad3b95e896e5102c94d10c660139c5c5bb42cf0"},
 ]
 
 [package.dependencies]
@@ -1029,4 +1029,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "40836a50ec045ac941091efda115618cf5d03b6f821274942eb5e86619392d15"
+content-hash = "3774e3981ee80b077a3cf440a30b568297a9beeb360cbb7878b59a8ee8a11464"
