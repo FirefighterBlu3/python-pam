@@ -56,7 +56,7 @@ pam.authenticate(user, password, service='login')
 Commandline example:
 
 ```bash
-[david@Scott python-pam]$ python pam/pam.py
+[david@Scott python-pam]$ python examples/pam.py
 Username: david
 Password:
 Auth result: Success (0)
