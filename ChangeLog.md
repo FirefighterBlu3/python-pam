@@ -1,6 +1,12 @@
 # ChangeLog
 
-## 2.1.2 Latest
+## 2.1.3 Latest
+December 22, 2026
+
+  - raise pylint to 4.2.1, tox to 4.71.1, mypy to 2.5.0, and pytest-env to 1.11.2
+  - refresh the hashed CI tox pin to 4.71.1
+
+## 2.1.2
 December 15, 2026
 
   - raise tox to 4.69.1, pylint to 4.2.0, mypy to 2.4.1, flake8 to 7.5.0, and pytest-env to 1.11.1
