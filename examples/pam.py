@@ -1,3 +1,9 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2007 Chris AtLee <chris@atlee.ca>
+# SPDX-FileCopyrightText: 2011-2026 David Ford <david@blue-labs.org>
+# SPDX-FileCopyrightText: 2020 Laurie Reeves <laurie.reeves@userful.com>
+# SPDX-FileContributor: Adam Williamson <awilliam@redhat.com>
+#
 # Now owned and maintained by David Ford, <david.ford@blue-labs.org>
 #
 # (c) 2007 Chris AtLee <chris@atlee.ca>

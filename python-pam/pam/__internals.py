@@ -1,3 +1,14 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2007 Chris AtLee <chris@atlee.ca>
+# SPDX-FileCopyrightText: 2011-2026 David Ford <david@blue-labs.org>
+# SPDX-FileCopyrightText: 2015 Will Mortensen <will@extrahop.com>
+# SPDX-FileCopyrightText: 2019 Niko Wenselowski <der@nik0.de>
+# SPDX-FileCopyrightText: 2020 Laurie Reeves <laurie.reeves@userful.com>
+# SPDX-FileCopyrightText: 2021 Aurélien Bompard <aurelien@bompard.org>
+# SPDX-FileContributor: Florian Best <best@univention.de>
+# SPDX-FileContributor: Ray Strode <rstrode@redhat.com>
+# SPDX-FileContributor: Fabio Fantoni <fantonifabio@tiscali.it>
+# SPDX-FileContributor: Jia Tan <tjtanjia.tan@gmail.com>
 """Internal PAM implementation using ctypes.
 
 This module provides the low-level interface to Linux-PAM using ctypes,
