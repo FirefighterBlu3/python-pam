@@ -21,3 +21,7 @@ updates:
     labels:
       - dependencies
       - github-actions
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
