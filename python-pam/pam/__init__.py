@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2021-2026 David Ford <david@blue-labs.org>
 """PAM (Pluggable Authentication Modules) interface for Python.
 
 This module provides a Python interface to Linux-PAM, allowing authentication

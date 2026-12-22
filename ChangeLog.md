@@ -62,7 +62,8 @@ Most testing has moved to occur underneath tox, this is superior as it provides 
 
 ### Merges
   - #22, #24, #25 by @abompard
-  - #21 by @spaceone and @LaurieReeves
+  - #21 by @spaceone
+  - #19 by @LaurieReeves (integrated out-of-band)
   - #16 by @okin
   - #14 by @codypiersall
   - #11 by @e4r7hbug and @hugovk
